@@ -1,0 +1,3191 @@
+{
+  "name": "satellites",
+  "children": [
+    {
+      "name": "Algeria",
+      "value": 5,
+      "children": [
+        {
+          "name": "Government",
+          "value": 5,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 3
+            },
+            {
+              "name": "Communications",
+              "value": 1
+            },
+            {
+              "name": "Technology Development",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Angola",
+      "value": 1,
+      "children": [
+        {
+          "name": "Government",
+          "value": 1,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Argentina",
+      "value": 58,
+      "children": [
+        {
+          "name": "Civil",
+          "value": 1,
+          "children": [
+            {
+              "name": "Technology Development",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Commercial",
+          "value": 55,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 37
+            },
+            {
+              "name": "Communications",
+              "value": 10
+            },
+            {
+              "name": "Maritime Tracking",
+              "value": 4
+            },
+            {
+              "name": "Technology Development",
+              "value": 3
+            },
+            {
+              "name": "Technology Demonstration",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Government",
+          "value": 2,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Australia",
+      "value": 27,
+      "children": [
+        {
+          "name": "Civil",
+          "value": 3,
+          "children": [
+            {
+              "name": "Technology Development",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "name": "Commercial",
+          "value": 20,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 8
+            },
+            {
+              "name": "Technology Demonstration",
+              "value": 5
+            },
+            {
+              "name": "Earth Observation",
+              "value": 4
+            },
+            {
+              "name": "Technology Development",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "name": "Military",
+          "value": 4,
+          "children": [
+            {
+              "name": "Technology Development",
+              "value": 3
+            },
+            {
+              "name": "Communications",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Austria",
+      "value": 2,
+      "children": [
+        {
+          "name": "Civil",
+          "value": 2,
+          "children": [
+            {
+              "name": "Earth Science",
+              "value": 1
+            },
+            {
+              "name": "Technology Development",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Azerbaijan",
+      "value": 2,
+      "children": [
+        {
+          "name": "Government",
+          "value": 2,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bangladesh",
+      "value": 1,
+      "children": [
+        {
+          "name": "Government",
+          "value": 1,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Belarus",
+      "value": 2,
+      "children": [
+        {
+          "name": "Government",
+          "value": 2,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 1
+            },
+            {
+              "name": "Earth Observation",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Belgium",
+      "value": 6,
+      "children": [
+        {
+          "name": "Civil",
+          "value": 1,
+          "children": [
+            {
+              "name": "Space Science",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Commercial",
+          "value": 3,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "name": "Military",
+          "value": 2,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bolivia",
+      "value": 1,
+      "children": [
+        {
+          "name": "Government",
+          "value": 1,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Brazil",
+      "value": 20,
+      "children": [
+        {
+          "name": "Civil",
+          "value": 2,
+          "children": [
+            {
+              "name": "Technology Development",
+              "value": 1
+            },
+            {
+              "name": "Earth Observation",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Commercial",
+          "value": 10,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 9
+            },
+            {
+              "name": "Technology Demonstration",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Government",
+          "value": 7,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 7
+            }
+          ]
+        },
+        {
+          "name": "Military",
+          "value": 1,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bulgaria",
+      "value": 2,
+      "children": [
+        {
+          "name": "Commercial",
+          "value": 2,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 1
+            },
+            {
+              "name": "Technology Development",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Canada",
+      "value": 67,
+      "children": [
+        {
+          "name": "Civil",
+          "value": 5,
+          "children": [
+            {
+              "name": "Technology Development",
+              "value": 4
+            },
+            {
+              "name": "Space Science",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Commercial",
+          "value": 47,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 40
+            },
+            {
+              "name": "Earth Science",
+              "value": 6
+            },
+            {
+              "name": "Earth Observation",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Government",
+          "value": 14,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 6
+            },
+            {
+              "name": "Technology Development",
+              "value": 4
+            },
+            {
+              "name": "Space Science",
+              "value": 2
+            },
+            {
+              "name": "Earth Science",
+              "value": 1
+            },
+            {
+              "name": "Space Observation",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Military",
+          "value": 1,
+          "children": [
+            {
+              "name": "Space Observation",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Chile",
+      "value": 6,
+      "children": [
+        {
+          "name": "Civil",
+          "value": 3,
+          "children": [
+            {
+              "name": "Earth Science",
+              "value": 2
+            },
+            {
+              "name": "Technology Development",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Government",
+          "value": 2,
+          "children": [
+            {
+              "name": "Technology Development",
+              "value": 1
+            },
+            {
+              "name": "Earth Observation",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Military",
+          "value": 1,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "China",
+      "value": 789,
+      "children": [
+        {
+          "name": "Civil",
+          "value": 33,
+          "children": [
+            {
+              "name": "Technology Development",
+              "value": 15
+            },
+            {
+              "name": "Earth Observation",
+              "value": 6
+            },
+            {
+              "name": "Communications",
+              "value": 6
+            },
+            {
+              "name": "Space Science",
+              "value": 3
+            },
+            {
+              "name": "Unknown",
+              "value": 1
+            },
+            {
+              "name": "Technology Demonstration",
+              "value": 1
+            },
+            {
+              "name": "Earth Science",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Commercial",
+          "value": 224,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 128
+            },
+            {
+              "name": "Communications",
+              "value": 42
+            },
+            {
+              "name": "Technology Development",
+              "value": 37
+            },
+            {
+              "name": "Navigation",
+              "value": 9
+            },
+            {
+              "name": "Meteorological",
+              "value": 6
+            },
+            {
+              "name": "Space Science",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "name": "Government",
+          "value": 326,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 114
+            },
+            {
+              "name": "Technology Development",
+              "value": 62
+            },
+            {
+              "name": "Global Positioning",
+              "value": 49
+            },
+            {
+              "name": "Navigation",
+              "value": 49
+            },
+            {
+              "name": "Communications",
+              "value": 30
+            },
+            {
+              "name": "Space Science",
+              "value": 19
+            },
+            {
+              "name": "Earth Science",
+              "value": 2
+            },
+            {
+              "name": "Technology Demonstration",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Military",
+          "value": 206,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 102
+            },
+            {
+              "name": "Navigation",
+              "value": 49
+            },
+            {
+              "name": "Global Positioning",
+              "value": 49
+            },
+            {
+              "name": "Technology Development",
+              "value": 3
+            },
+            {
+              "name": "Communications",
+              "value": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Colombia",
+      "value": 2,
+      "children": [
+        {
+          "name": "Military",
+          "value": 2,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Czech Republic",
+      "value": 4,
+      "children": [
+        {
+          "name": "Civil",
+          "value": 1,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Commercial",
+          "value": 2,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 1
+            },
+            {
+              "name": "Technology Development",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Government",
+          "value": 1,
+          "children": [
+            {
+              "name": "Technology Demonstration",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Denmark",
+      "value": 6,
+      "children": [
+        {
+          "name": "Civil",
+          "value": 2,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 1
+            },
+            {
+              "name": "Space Science",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Commercial",
+          "value": 2,
+          "children": [
+            {
+              "name": "Technology Development",
+              "value": 1
+            },
+            {
+              "name": "Earth Observation",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Government",
+          "value": 1,
+          "children": [
+            {
+              "name": "Technology Development",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Military",
+          "value": 1,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ESA",
+      "value": 97,
+      "children": [
+        {
+          "name": "Civil",
+          "value": 2,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 1
+            },
+            {
+              "name": "Earth Science",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Commercial",
+          "value": 59,
+          "children": [
+            {
+              "name": "Navigation",
+              "value": 28
+            },
+            {
+              "name": "Global Positioning",
+              "value": 28
+            },
+            {
+              "name": "Communications",
+              "value": 2
+            },
+            {
+              "name": "Technology Development",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Government",
+          "value": 36,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 18
+            },
+            {
+              "name": "Space Science",
+              "value": 10
+            },
+            {
+              "name": "Technology Development",
+              "value": 3
+            },
+            {
+              "name": "Communications",
+              "value": 2
+            },
+            {
+              "name": "Technology Demonstration",
+              "value": 2
+            },
+            {
+              "name": "Earth Science",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ecuador",
+      "value": 1,
+      "children": [
+        {
+          "name": "Civil",
+          "value": 1,
+          "children": [
+            {
+              "name": "Technology Development",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Egypt",
+      "value": 8,
+      "children": [
+        {
+          "name": "Commercial",
+          "value": 1,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Government",
+          "value": 6,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 3
+            },
+            {
+              "name": "Communications",
+              "value": 2
+            },
+            {
+              "name": "Technology Development",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Military",
+          "value": 1,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Estonia",
+      "value": 1,
+      "children": [
+        {
+          "name": "Civil",
+          "value": 1,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ethiopia",
+      "value": 2,
+      "children": [
+        {
+          "name": "Government",
+          "value": 2,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Finland",
+      "value": 25,
+      "children": [
+        {
+          "name": "Civil",
+          "value": 2,
+          "children": [
+            {
+              "name": "Technology Development",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "name": "Commercial",
+          "value": 23,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 23
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "France",
+      "value": 49,
+      "children": [
+        {
+          "name": "Civil",
+          "value": 2,
+          "children": [
+            {
+              "name": "Earth Science",
+              "value": 1
+            },
+            {
+              "name": "Technology Demonstration",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Commercial",
+          "value": 18,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 13
+            },
+            {
+              "name": "Technology Development",
+              "value": 3
+            },
+            {
+              "name": "Technology Demonstration",
+              "value": 1
+            },
+            {
+              "name": "Communications",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Government",
+          "value": 10,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 6
+            },
+            {
+              "name": "Communications",
+              "value": 1
+            },
+            {
+              "name": "Earth Science",
+              "value": 1
+            },
+            {
+              "name": "Earth",
+              "value": 1
+            },
+            {
+              "name": "Space Observation",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Military",
+          "value": 19,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 11
+            },
+            {
+              "name": "Communications",
+              "value": 6
+            },
+            {
+              "name": "Technology Development",
+              "value": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Germany",
+      "value": 58,
+      "children": [
+        {
+          "name": "Civil",
+          "value": 22,
+          "children": [
+            {
+              "name": "Technology Development",
+              "value": 10
+            },
+            {
+              "name": "Technology Demonstration",
+              "value": 6
+            },
+            {
+              "name": "Space Science",
+              "value": 3
+            },
+            {
+              "name": "Earth Observation",
+              "value": 2
+            },
+            {
+              "name": "Educational",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Commercial",
+          "value": 14,
+          "children": [
+            {
+              "name": "Technology Development",
+              "value": 8
+            },
+            {
+              "name": "Technology Demonstration",
+              "value": 4
+            },
+            {
+              "name": "Communications",
+              "value": 1
+            },
+            {
+              "name": "Earth Observation",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Government",
+          "value": 14,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 7
+            },
+            {
+              "name": "Technology Development",
+              "value": 6
+            },
+            {
+              "name": "Earth Science",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Military",
+          "value": 8,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 6
+            },
+            {
+              "name": "Communications",
+              "value": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Greece",
+      "value": 6,
+      "children": [
+        {
+          "name": "Commercial",
+          "value": 3,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "name": "Government",
+          "value": 1,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Military",
+          "value": 2,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hungary",
+      "value": 2,
+      "children": [
+        {
+          "name": "Commercial",
+          "value": 2,
+          "children": [
+            {
+              "name": "Technology Demonstration",
+              "value": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "India",
+      "value": 74,
+      "children": [
+        {
+          "name": "Civil",
+          "value": 3,
+          "children": [
+            {
+              "name": "Technology Development",
+              "value": 2
+            },
+            {
+              "name": "Earth Science",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Commercial",
+          "value": 2,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "name": "Government",
+          "value": 61,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 21
+            },
+            {
+              "name": "Communications",
+              "value": 17
+            },
+            {
+              "name": "Navigation",
+              "value": 9
+            },
+            {
+              "name": "Regional Positioning",
+              "value": 8
+            },
+            {
+              "name": "Technology Development",
+              "value": 2
+            },
+            {
+              "name": "Space Science",
+              "value": 2
+            },
+            {
+              "name": "Technology Demonstration",
+              "value": 1
+            },
+            {
+              "name": "Earth Science",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Military",
+          "value": 8,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 6
+            },
+            {
+              "name": "Communications",
+              "value": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Indonesia",
+      "value": 8,
+      "children": [
+        {
+          "name": "Commercial",
+          "value": 4,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 4
+            }
+          ]
+        },
+        {
+          "name": "Government",
+          "value": 4,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 3
+            },
+            {
+              "name": "Technology Development",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Iran",
+      "value": 2,
+      "children": [
+        {
+          "name": "Military",
+          "value": 2,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Iraq",
+      "value": 1,
+      "children": [
+        {
+          "name": "Civil",
+          "value": 1,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Israel",
+      "value": 34,
+      "children": [
+        {
+          "name": "Civil",
+          "value": 2,
+          "children": [
+            {
+              "name": "Technology Development",
+              "value": 1
+            },
+            {
+              "name": "Space Science",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Commercial",
+          "value": 16,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 11
+            },
+            {
+              "name": "Technology Development",
+              "value": 4
+            },
+            {
+              "name": "Earth Observation",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Government",
+          "value": 4,
+          "children": [
+            {
+              "name": "Technology Development",
+              "value": 3
+            },
+            {
+              "name": "Earth Observation",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Military",
+          "value": 12,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 9
+            },
+            {
+              "name": "Communications",
+              "value": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Italy",
+      "value": 32,
+      "children": [
+        {
+          "name": "Civil",
+          "value": 6,
+          "children": [
+            {
+              "name": "Technology Development",
+              "value": 2
+            },
+            {
+              "name": "Space Science",
+              "value": 2
+            },
+            {
+              "name": "Earth Observation",
+              "value": 1
+            },
+            {
+              "name": "Communications",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Commercial",
+          "value": 3,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 1
+            },
+            {
+              "name": "Technology Demonstration",
+              "value": 1
+            },
+            {
+              "name": "Communications",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Government",
+          "value": 10,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 7
+            },
+            {
+              "name": "Communications",
+              "value": 1
+            },
+            {
+              "name": "Space Science",
+              "value": 1
+            },
+            {
+              "name": "Earth Science",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Military",
+          "value": 13,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 9
+            },
+            {
+              "name": "Communications",
+              "value": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Japan",
+      "value": 101,
+      "children": [
+        {
+          "name": "Civil",
+          "value": 18,
+          "children": [
+            {
+              "name": "Technology Development",
+              "value": 10
+            },
+            {
+              "name": "Earth Observation",
+              "value": 5
+            },
+            {
+              "name": "Technology Demonstration",
+              "value": 1
+            },
+            {
+              "name": "Communications",
+              "value": 1
+            },
+            {
+              "name": "Space Science",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Commercial",
+          "value": 39,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 20
+            },
+            {
+              "name": "Earth Observation",
+              "value": 12
+            },
+            {
+              "name": "Technology Development",
+              "value": 3
+            },
+            {
+              "name": "Technology Demonstration",
+              "value": 2
+            },
+            {
+              "name": "Earth Science",
+              "value": 1
+            },
+            {
+              "name": "Space Science",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Government",
+          "value": 42,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 23
+            },
+            {
+              "name": "Technology Development",
+              "value": 5
+            },
+            {
+              "name": "Navigation",
+              "value": 5
+            },
+            {
+              "name": "Regional Positioning",
+              "value": 5
+            },
+            {
+              "name": "Space Science",
+              "value": 2
+            },
+            {
+              "name": "Communications",
+              "value": 1
+            },
+            {
+              "name": "Technology Demonstration",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Military",
+          "value": 2,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Jordan",
+      "value": 1,
+      "children": [
+        {
+          "name": "Civil",
+          "value": 1,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kazakhstan",
+      "value": 6,
+      "children": [
+        {
+          "name": "Civil",
+          "value": 1,
+          "children": [
+            {
+              "name": "Technology Development",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Commercial",
+          "value": 3,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 2
+            },
+            {
+              "name": "Earth Observation",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Government",
+          "value": 2,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kenya",
+      "value": 1,
+      "children": [
+        {
+          "name": "Government",
+          "value": 1,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kuwait",
+      "value": 2,
+      "children": [
+        {
+          "name": "Civil",
+          "value": 2,
+          "children": [
+            {
+              "name": "Technology Development",
+              "value": 1
+            },
+            {
+              "name": "Communications",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Laos",
+      "value": 1,
+      "children": [
+        {
+          "name": "Government",
+          "value": 1,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lithuania",
+      "value": 5,
+      "children": [
+        {
+          "name": "Commercial",
+          "value": 5,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 3
+            },
+            {
+              "name": "Technology Development",
+              "value": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Luxembourg",
+      "value": 58,
+      "children": [
+        {
+          "name": "Commercial",
+          "value": 56,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 34
+            },
+            {
+              "name": "Earth Observation",
+              "value": 22
+            }
+          ]
+        },
+        {
+          "name": "Government",
+          "value": 1,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Military",
+          "value": 1,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Malaysia",
+      "value": 4,
+      "children": [
+        {
+          "name": "Commercial",
+          "value": 3,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "name": "Government",
+          "value": 1,
+          "children": [
+            {
+              "name": "Technology Development",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mexico",
+      "value": 8,
+      "children": [
+        {
+          "name": "Civil",
+          "value": 1,
+          "children": [
+            {
+              "name": "Technology Development",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Commercial",
+          "value": 1,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Government",
+          "value": 3,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 2
+            },
+            {
+              "name": "Earth Observation",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Military",
+          "value": 3,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 2
+            },
+            {
+              "name": "Communications",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Monaco",
+      "value": 3,
+      "children": [
+        {
+          "name": "Civil",
+          "value": 1,
+          "children": [
+            {
+              "name": "Technology Development",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Commercial",
+          "value": 1,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Government",
+          "value": 1,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Morocco",
+      "value": 3,
+      "children": [
+        {
+          "name": "Government",
+          "value": 3,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 2
+            },
+            {
+              "name": "Technology Development",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Multinational",
+      "value": 72,
+      "children": [
+        {
+          "name": "Civil",
+          "value": 10,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 6
+            },
+            {
+              "name": "Space Science",
+              "value": 3
+            },
+            {
+              "name": "Technology Development",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Commercial",
+          "value": 42,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 42
+            }
+          ]
+        },
+        {
+          "name": "Government",
+          "value": 20,
+          "children": [
+            {
+              "name": "Space Science",
+              "value": 8
+            },
+            {
+              "name": "Communications",
+              "value": 6
+            },
+            {
+              "name": "Earth Observation",
+              "value": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Nepal",
+      "value": 1,
+      "children": [
+        {
+          "name": "Civil",
+          "value": 1,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Netherlands",
+      "value": 15,
+      "children": [
+        {
+          "name": "Civil",
+          "value": 2,
+          "children": [
+            {
+              "name": "Technology Development",
+              "value": 1
+            },
+            {
+              "name": "Communications",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Commercial",
+          "value": 11,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 7
+            },
+            {
+              "name": "Technology Development",
+              "value": 4
+            }
+          ]
+        },
+        {
+          "name": "Government",
+          "value": 2,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 1
+            },
+            {
+              "name": "Technology Development",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "New Zealand",
+      "value": 1,
+      "children": [
+        {
+          "name": "Commercial",
+          "value": 1,
+          "children": [
+            {
+              "name": "Technology Development",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Nigeria",
+      "value": 4,
+      "children": [
+        {
+          "name": "Commercial",
+          "value": 1,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Government",
+          "value": 3,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 2
+            },
+            {
+              "name": "Technology Development",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Norway",
+      "value": 13,
+      "children": [
+        {
+          "name": "Commercial",
+          "value": 3,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "name": "Government",
+          "value": 7,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 4
+            },
+            {
+              "name": "Communications",
+              "value": 2
+            },
+            {
+              "name": "Earth Science",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Military",
+          "value": 3,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 2
+            },
+            {
+              "name": "Technology Demonstration",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pakistan",
+      "value": 4,
+      "children": [
+        {
+          "name": "Commercial",
+          "value": 1,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Government",
+          "value": 3,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 2
+            },
+            {
+              "name": "Communications",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Peru",
+      "value": 1,
+      "children": [
+        {
+          "name": "Government",
+          "value": 1,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Poland",
+      "value": 7,
+      "children": [
+        {
+          "name": "Commercial",
+          "value": 7,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 5
+            },
+            {
+              "name": "Technology Demonstration",
+              "value": 1
+            },
+            {
+              "name": "Technology Development",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Russia",
+      "value": 288,
+      "children": [
+        {
+          "name": "Civil",
+          "value": 11,
+          "children": [
+            {
+              "name": "Space Science",
+              "value": 8
+            },
+            {
+              "name": "Technology Development",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "name": "Commercial",
+          "value": 108,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 44
+            },
+            {
+              "name": "Navigation",
+              "value": 30
+            },
+            {
+              "name": "Global Positioning",
+              "value": 30
+            },
+            {
+              "name": "Earth Observation",
+              "value": 3
+            },
+            {
+              "name": "Space Science",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Government",
+          "value": 26,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 17
+            },
+            {
+              "name": "Communications",
+              "value": 5
+            },
+            {
+              "name": "Space Science",
+              "value": 3
+            },
+            {
+              "name": "Technology Development",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Military",
+          "value": 143,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 47
+            },
+            {
+              "name": "Global Positioning",
+              "value": 30
+            },
+            {
+              "name": "Navigation",
+              "value": 30
+            },
+            {
+              "name": "Earth Observation",
+              "value": 20
+            },
+            {
+              "name": "Technology Development",
+              "value": 6
+            },
+            {
+              "name": "Space Observation",
+              "value": 3
+            },
+            {
+              "name": "Earth",
+              "value": 3
+            },
+            {
+              "name": "Earth Science",
+              "value": 2
+            },
+            {
+              "name": "Surveillance",
+              "value": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Saudi Arabia",
+      "value": 13,
+      "children": [
+        {
+          "name": "Civil",
+          "value": 1,
+          "children": [
+            {
+              "name": "Technology Development",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Commercial",
+          "value": 7,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 5
+            },
+            {
+              "name": "Technology Development",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "name": "Government",
+          "value": 5,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 4
+            },
+            {
+              "name": "Communications",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sinapore",
+      "value": 1,
+      "children": [
+        {
+          "name": "Commercial",
+          "value": 1,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Singapore",
+      "value": 13,
+      "children": [
+        {
+          "name": "Civil",
+          "value": 4,
+          "children": [
+            {
+              "name": "Technology Development",
+              "value": 2
+            },
+            {
+              "name": "Earth Science",
+              "value": 1
+            },
+            {
+              "name": "Earth Observation",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Commercial",
+          "value": 6,
+          "children": [
+            {
+              "name": "Technology Development",
+              "value": 3
+            },
+            {
+              "name": "Communications",
+              "value": 2
+            },
+            {
+              "name": "Earth Observation",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Government",
+          "value": 2,
+          "children": [
+            {
+              "name": "Earth Science",
+              "value": 1
+            },
+            {
+              "name": "Earth Observation",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Military",
+          "value": 1,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Slovenia",
+      "value": 2,
+      "children": [
+        {
+          "name": "Civil",
+          "value": 2,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 1
+            },
+            {
+              "name": "Technology Development",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "South Africa",
+      "value": 6,
+      "children": [
+        {
+          "name": "Civil",
+          "value": 3,
+          "children": [
+            {
+              "name": "Technology Development",
+              "value": 1
+            },
+            {
+              "name": "Educational",
+              "value": 1
+            },
+            {
+              "name": "Earth Observation",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Government",
+          "value": 3,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "South Korea",
+      "value": 29,
+      "children": [
+        {
+          "name": "Civil",
+          "value": 5,
+          "children": [
+            {
+              "name": "Space Science",
+              "value": 2
+            },
+            {
+              "name": "Earth Observation",
+              "value": 2
+            },
+            {
+              "name": "Technology Demonstration",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Commercial",
+          "value": 9,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 4
+            },
+            {
+              "name": "Communications",
+              "value": 4
+            },
+            {
+              "name": "Technology Development",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Government",
+          "value": 13,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 8
+            },
+            {
+              "name": "Technology Development",
+              "value": 2
+            },
+            {
+              "name": "Communications",
+              "value": 1
+            },
+            {
+              "name": "Space Science",
+              "value": 1
+            },
+            {
+              "name": "Technology Demonstration",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Military",
+          "value": 2,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Spain",
+      "value": 32,
+      "children": [
+        {
+          "name": "Civil",
+          "value": 2,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 1
+            },
+            {
+              "name": "Technology Development",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Commercial",
+          "value": 15,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 11
+            },
+            {
+              "name": "Earth Observation",
+              "value": 4
+            }
+          ]
+        },
+        {
+          "name": "Government",
+          "value": 9,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 4
+            },
+            {
+              "name": "Earth Observation",
+              "value": 3
+            },
+            {
+              "name": "Technology Development",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "name": "Military",
+          "value": 6,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 3
+            },
+            {
+              "name": "Communications",
+              "value": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sudan",
+      "value": 1,
+      "children": [
+        {
+          "name": "Government",
+          "value": 1,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sweden",
+      "value": 5,
+      "children": [
+        {
+          "name": "Commercial",
+          "value": 3,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 2
+            },
+            {
+              "name": "Communications",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Government",
+          "value": 1,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Military",
+          "value": 1,
+          "children": [
+            {
+              "name": "Technology Development",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Switzerland",
+      "value": 13,
+      "children": [
+        {
+          "name": "Civil",
+          "value": 1,
+          "children": [
+            {
+              "name": "Technology Development",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Commercial",
+          "value": 12,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 10
+            },
+            {
+              "name": "Technology Development",
+              "value": 1
+            },
+            {
+              "name": "Space Science",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Taiwan",
+      "value": 21,
+      "children": [
+        {
+          "name": "Civil",
+          "value": 6,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 5
+            },
+            {
+              "name": "Earth Science",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Commercial",
+          "value": 1,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Government",
+          "value": 14,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 12
+            },
+            {
+              "name": "Earth Science",
+              "value": 1
+            },
+            {
+              "name": "Space Science",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Thailand",
+      "value": 7,
+      "children": [
+        {
+          "name": "Civil",
+          "value": 1,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Commercial",
+          "value": 3,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "name": "Government",
+          "value": 1,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Military",
+          "value": 2,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tunisia",
+      "value": 1,
+      "children": [
+        {
+          "name": "Commercial",
+          "value": 1,
+          "children": [
+            {
+              "name": "Technology Development",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Turkey",
+      "value": 15,
+      "children": [
+        {
+          "name": "Civil",
+          "value": 4,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 2
+            },
+            {
+              "name": "Technology Development",
+              "value": 1
+            },
+            {
+              "name": "Communications",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Commercial",
+          "value": 8,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 7
+            },
+            {
+              "name": "Earth Observation",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Government",
+          "value": 1,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Military",
+          "value": 2,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Turkmenistan",
+      "value": 2,
+      "children": [
+        {
+          "name": "Commercial",
+          "value": 1,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Government",
+          "value": 1,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "UK",
+      "value": 1,
+      "children": [
+        {
+          "name": "Commercial",
+          "value": 1,
+          "children": [
+            {
+              "name": "Technology Development",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "USA",
+      "value": 5404,
+      "children": [
+        {
+          "name": "Civil",
+          "value": 55,
+          "children": [
+            {
+              "name": "Technology Development",
+              "value": 26
+            },
+            {
+              "name": "Space Science",
+              "value": 12
+            },
+            {
+              "name": "Earth Observation",
+              "value": 9
+            },
+            {
+              "name": "Technology Demonstration",
+              "value": 4
+            },
+            {
+              "name": "Communications",
+              "value": 2
+            },
+            {
+              "name": "Educational",
+              "value": 1
+            },
+            {
+              "name": "Earth Science",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Commercial",
+          "value": 4897,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 4349
+            },
+            {
+              "name": "Earth Observation",
+              "value": 396
+            },
+            {
+              "name": "Technology Development",
+              "value": 37
+            },
+            {
+              "name": "Global Positioning",
+              "value": 35
+            },
+            {
+              "name": "Navigation",
+              "value": 35
+            },
+            {
+              "name": "Surveillance",
+              "value": 18
+            },
+            {
+              "name": "Technology Demonstration",
+              "value": 13
+            },
+            {
+              "name": "Maritime Tracking",
+              "value": 5
+            },
+            {
+              "name": "Earth Science",
+              "value": 5
+            },
+            {
+              "name": "Mission Extension Technology",
+              "value": 2
+            },
+            {
+              "name": "Space Science",
+              "value": 1
+            },
+            {
+              "name": "Satellite Positioning",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Government",
+          "value": 169,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 85
+            },
+            {
+              "name": "Earth Observation",
+              "value": 41
+            },
+            {
+              "name": "Space Science",
+              "value": 22
+            },
+            {
+              "name": "Technology Development",
+              "value": 14
+            },
+            {
+              "name": "Technology Demonstration",
+              "value": 4
+            },
+            {
+              "name": "Earth Science",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "name": "Military",
+          "value": 283,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 70
+            },
+            {
+              "name": "Technology Development",
+              "value": 58
+            },
+            {
+              "name": "Communications",
+              "value": 54
+            },
+            {
+              "name": "Global Positioning",
+              "value": 35
+            },
+            {
+              "name": "Navigation",
+              "value": 35
+            },
+            {
+              "name": "Technology Demonstration",
+              "value": 12
+            },
+            {
+              "name": "Unknown",
+              "value": 9
+            },
+            {
+              "name": "Space Observation",
+              "value": 7
+            },
+            {
+              "name": "Space Science",
+              "value": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ukraine",
+      "value": 3,
+      "children": [
+        {
+          "name": "Civil",
+          "value": 2,
+          "children": [
+            {
+              "name": "Technology Development",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "name": "Government",
+          "value": 1,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "United Arab Emirates",
+      "value": 15,
+      "children": [
+        {
+          "name": "Civil",
+          "value": 2,
+          "children": [
+            {
+              "name": "Technology Development",
+              "value": 1
+            },
+            {
+              "name": "Earth Observation",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Commercial",
+          "value": 5,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "name": "Government",
+          "value": 5,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "name": "Military",
+          "value": 3,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 2
+            },
+            {
+              "name": "Earth Observation",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "United Kingdom",
+      "value": 660,
+      "children": [
+        {
+          "name": "Civil",
+          "value": 1,
+          "children": [
+            {
+              "name": "Space Science",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Commercial",
+          "value": 648,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 629
+            },
+            {
+              "name": "Technology Development",
+              "value": 12
+            },
+            {
+              "name": "Earth Observation",
+              "value": 6
+            },
+            {
+              "name": "Platform",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Government",
+          "value": 5,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 2
+            },
+            {
+              "name": "Communications",
+              "value": 1
+            },
+            {
+              "name": "Technology Development",
+              "value": 1
+            },
+            {
+              "name": "Space Science",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "Military",
+          "value": 6,
+          "children": [
+            {
+              "name": "Communications",
+              "value": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Venezuela",
+      "value": 2,
+      "children": [
+        {
+          "name": "Government",
+          "value": 2,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Vietnam",
+      "value": 4,
+      "children": [
+        {
+          "name": "Government",
+          "value": 4,
+          "children": [
+            {
+              "name": "Earth Observation",
+              "value": 2
+            },
+            {
+              "name": "Communications",
+              "value": 2
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

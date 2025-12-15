@@ -1,0 +1,221 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Who owns orbital space?</title>
+<script src="https://d3js.org/d3.v7.min.js"></script>
+<style>
+  body { margin:0; background: rgb(113, 7, 7); font-family:serif; }
+  svg { width:100vw; height:100vh; }
+  circle { cursor:pointer; }
+  text { pointer-events:none; user-select:none; color:black; }
+  .tooltip {
+  position: absolute;
+  background-color: rgba(194, 194, 194, 0.514);
+  padding: 8px 10px;
+  border-radius: 4px;
+  color: black;
+  font-size: 10px;
+  pointer-events: none;
+}
+#title{
+    padding: 15px;
+    font-family: sans-serif;
+    color: white;
+    position: absolute;
+    cursor: pointer;
+
+}
+#about {
+font-size: 12px;
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 15px;
+  border-radius: 4px;
+  background: rgba(194,194,194,0.9);
+  color: black;
+  padding: 8px;
+  width: 200px;
+  z-index: 10;
+}
+
+#title:hover #about{
+    display: block;
+}
+
+</style>
+</head>
+<body>
+<div id="title">WHO OWNS ORBITAL SPACE?
+    <div id="about"> Roughly 12,000 satellites orbit Earth. The Satellite Database assembled by the Union for Concerned Scientists in 2025 accounts for roughly 7,500 of these satellites. <br><br>  
+    Check out my other projects here.</div>
+</div>   
+<svg id="viz"></svg>
+<div id="tooltip" class="tooltip" style="visibility:hidden; position:absolute;"></div>
+
+<script>
+
+// Load your uploaded JSON data
+d3.json("country_users_purpose.json").then(data => {
+  const root = d3.hierarchy(data);
+  runHierarchy(root);
+});
+
+// Main drill-down controller
+function runHierarchy(root) {
+  const width = window.innerWidth;
+  const height = window.innerHeight;
+  const svg = d3.select("#viz")
+    .attr("viewBox", [0, 0, width, height]);
+
+  let current = root;
+  let parentStack = [];
+
+  render(current);
+
+  // -------------------------------
+  // RENDER A SINGLE LEVEL
+  // -------------------------------
+  function render(node) {
+    svg.selectAll("*").remove();   
+
+    const children = node.children || [];
+    if (!children.length) return;
+
+    const radius = computeRadialRadius(children);
+
+    // Initialize child node positions at center
+    children.forEach(d => {
+      d.x = width/2;
+      d.y = height/2;
+    });
+
+    // Force simulation
+    const sim = d3.forceSimulation(children)
+      .force("center", d3.forceCenter(width/2, height/2))
+      .force("radial", d3.forceRadial(radius, width/2, height/2).strength(0.12))
+      .force("collide", d3.forceCollide(d => radiusFor(d) + 4))
+      .on("tick", ticked);
+
+    // Node circles (start radius 0)
+    const nodeEl = svg.selectAll("circle")
+      .data(children)
+      .join("circle")
+        .attr("fill", "#4c6ef5")
+        .attr("stroke", "black")
+        .attr("stroke-width", 1)
+        .attr("r", 0)
+        .on("click", (event, d) => {
+          event.stopPropagation();
+          if (d.children) {
+            parentStack.push(node);
+            render(d);
+          }
+        });
+    
+
+    // Grow-in animation
+    nodeEl.transition()
+      .duration(1000)
+      .delay((d,i) => i * 30)
+      .attr("r", d => radiusFor(d));
+      
+      
+      const tooltip = d3.select("#tooltip");
+
+nodeEl
+  .on("mouseover", (event, d) => {
+      tooltip
+        .style("visibility", "visible")
+        .text(`${d.data.value  ?? ""} OBJECTS`);
+  })
+  .on("mousemove", (event) => {
+      tooltip
+        .style("left", (event.pageX + 12) + "px")
+        .style("top",  (event.pageY - 12) + "px");
+  })
+  .on("mouseout", () => {
+      tooltip.style("visibility", "hidden");
+  });
+
+  nodeEl.call(d3.drag()
+        .on("start", dragstarted)
+        .on("drag", dragged)
+        .on("end", dragended));
+
+    // Labels
+    const label = svg.selectAll("text")
+      .data(children)
+      .join("text")
+        .attr("font-size", 11)
+        .attr("fill", "white")
+        .attr("text-anchor", "middle")
+        .attr("dy", 4)
+        .text(d => d.data.name);
+
+
+
+    
+    
+    function ticked() {
+      nodeEl.attr("cx", d => d.x).attr("cy", d => d.y);
+      label.attr("x", d => d.x).attr("y", d => d.y);
+    }
+
+    // Clicking the background goes back up
+    svg.on("click", () => {
+      if (parentStack.length > 0) {
+        const prev = parentStack.pop();
+        render(prev);
+      }
+    });
+
+    function dragstarted(event) {
+    if (!event.active) sim.alphaTarget(0.3).restart();
+    event.subject.fx = event.subject.x;
+    event.subject.fy = event.subject.y;
+  }
+
+  // Update the subject (dragged node) position during drag.
+  function dragged(event) {
+    event.subject.fx = event.x;
+    event.subject.fy = event.y;
+  }
+
+  // Restore the target alpha so the simulation cools after dragging ends.
+  // Unfix the subject position now that it’s no longer being dragged.
+  function dragended(event) {
+    if (!event.active) sim.alphaTarget(0);
+    event.subject.fx = null;
+    event.subject.fy = null;
+  }
+
+  }
+
+  function computeRadialRadius(children) {
+  const h = window.innerHeight;
+
+  const perNode = 10;  
+
+  const byNodeCount = children.length * perNode;
+
+  const byHeight = h * 0.3;  
+
+  return Math.min(byNodeCount, byHeight);
+}
+
+  // Radius scaling logic
+  function radiusFor(d) {
+    // leaves have a 'value', internal nodes may only have 'value' from sum
+    return Math.sqrt(d.data.value || 15) * height / 300;
+  }
+
+}
+
+
+
+
+</script>
+</body>
+</html>
